@@ -1,6 +1,6 @@
 cask "flowlight" do
-  version "0.19.4"
-  sha256 "30544dccdc10faa783ab2774e80a65067a4e9be8837f1c87ee5371f770ffe6ab"
+  version "0.19.5"
+  sha256 "b322a90533288f2581ebf91fb56ce4db73862edb43a4499251819faed5364917"
 
   url "https://github.com/xinbetween/flowlight/releases/download/v#{version}/Flowlight.dmg"
   name "Flowlight"
